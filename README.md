@@ -30,13 +30,6 @@ WISET 공학연구팀제 · 5인 연구팀 · 2024.04 ~ 2024.10
 
 `Python` `Pandas` `scikit-learn`
 
-### Spring AI 상담 챗봇
-SKALA Spring AI 종합실습 · 2026.08
-
-사내 규정 검색, 주문 조회, 교환·환불 승인을 한 흐름으로 묶은 상담 서버입니다. 답변은 질문 20건의 골든 셋으로, 차단 동작은 공격 입력 10종으로 테스트했습니다. 외부 AI 키 없이도 테스트가 돌아갑니다.
-
-`Java` `Spring Boot` `Spring AI` `H2` · 종합실습: [skala-project-helpdesk](https://github.com/SuJeongHong/skala-project-helpdesk) · 단계별 실습: [skala-spring-ai-labs](https://github.com/SuJeongHong/skala-spring-ai-labs)
-
 ## 기술
 
 - **언어**: Python, Java, SQL
